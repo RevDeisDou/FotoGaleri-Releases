@@ -1,5 +1,7 @@
 # FotoGaleri
 
+# BU PROJE VE AŞAĞIDAKI YAZILAR TAMAMEN AI ILE HAZIRLANMIŞTIR. EDITLENMEMISTIR.
+
 FotoGaleri, Windows 10 ve Windows 11 (x64) için yerel çalışan, Türkçe bir fotoğraf ve ekran görüntüsü yöneticisidir. Kurulum gerektirmeden tek bir taşınabilir EXE dosyasıyla çalışır.
 
 [**Windows x64 için son sürümü indir**](https://github.com/RevDeisDou/FotoGaleri-Releases/releases/latest) · [Güncellemeler](#güncellemeler) · [Klavye kısayolları](#klavye-kısayolları)
