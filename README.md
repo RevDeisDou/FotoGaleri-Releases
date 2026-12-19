@@ -1,17 +1,28 @@
 # FotoGaleri
 
-# BU PROJE VE AŞAĞIDAKI YAZILAR TAMAMEN AI ILE HAZIRLANMIŞTIR. EDITLENMEMISTIR.
-
-FotoGaleri, Windows 10 ve Windows 11 (x64) için yerel çalışan, Türkçe bir fotoğraf ve ekran görüntüsü yöneticisidir. Kurulum gerektirmeden tek bir taşınabilir EXE dosyasıyla çalışır.
+FotoGaleri, Windows 10 ve Windows 11 (x64) için yerel çalışan, Türkçe ve İngilizce destekli bir fotoğraf ve ekran görüntüsü yöneticisidir. Kurulum sihirbazını veya taşınabilir EXE’yi seçebilirsin.
 
 [**Windows x64 için son sürümü indir**](https://github.com/RevDeisDou/FotoGaleri-Releases/releases/latest) · [Güncellemeler](#güncellemeler) · [Klavye kısayolları](#klavye-kısayolları)
 
 ## İlk kullanım
 
-1. Sürüm sayfasındaki **Assets** listesinden adı `FotoGaleri-v` ile başlayıp `.exe` ile biten dosyayı indirin. GitHub hesabı gerekmez.
-2. Dosyayı yazma izniniz olan kişisel bir klasöre taşıyın. Örneğin `%LOCALAPPDATA%\Programs\FotoGaleri` klasörünü oluşturabilirsiniz.
-3. Dosyayı açın. FotoGaleri, Resimler ve Ekran Görüntüleri klasörlerinizi tarar. Başka bir klasör eklemek için sol menüdeki **Ekle** düğmesini kullanın.
-4. Masaüstü kısayolu oluşturursanız adını **FotoGaleri** yapın. Böylece uygulama yeni sürüme geçerken kısayolu da güncelleyebilir.
+1. [Kurulum sihirbazını indir](https://github.com/RevDeisDou/FotoGaleri-Releases/releases/latest/download/Setup.exe) ve **Setup.exe** dosyasını aç. Kurulum yalnızca mevcut Windows hesabına yapılır.
+2. Türkçe veya İngilizce seç. İstersen masaüstü kısayolu ve **FotoGaleri ile aç** sağ tık komutu ekle. Windows 11’de bu komut **Daha fazla seçenek göster** altında bulunabilir.
+3. Uygulamayı Başlat menüsünden aç. FotoGaleri, Resimler ve Ekran Görüntüleri klasörlerini tarar. Başka bir klasör eklemek için sol menüdeki **Ekle** düğmesini kullan.
+
+**Taşınabilir kullanım** için sürüm sayfasındaki sürüm numaralı EXE’yi ayrı bir kişisel klasöre indirip açabilirsin. Sağ tık komutu için kurulum sihirbazını bir kez çalıştırman gerekir. Uygulama dilini **Ayarlar → Görünüm → Dil** bölümünden değiştirebilirsin.
+
+## English
+
+[Download Setup.exe](https://github.com/RevDeisDou/FotoGaleri-Releases/releases/latest/download/Setup.exe) for Windows 10/11 x64. Choose English and optionally enable the desktop shortcut and **Open with FotoGaleri**. On Windows 11, check **Show more options**. Alternatively, download the versioned EXE from the latest release for portable use. Use **Settings → Appearance → Language** to switch languages.
+
+Photos and OCR text stay on your computer. Manage background indexing in **Settings → Search**. **Settings → Updates** lets you check for signed updates without a GitHub account, review changes and prepare a bug report. Reports are public. Review the text and remove personal information before submitting on GitHub. The updater keeps one previous verified release in the same folder and sends older recognized builds to the Recycle Bin.
+
+## Hata bildirimi ve yenilikler
+
+**Ayarlar → Güncellemeler** altında **Hata bildir** bölümünde sorununu yaz, metni kopyala ve GitHub sayfasına yapıştır. Göndermek için GitHub oturumu gerekir. Bildirim herkese açıktır. Kişisel bilgi ekleme. Güncelleme notlarını aynı bölümde **Yenilikler** ile tekrar açabilirsin.
+
+Yeni sürüm açıldığında aynı klasördeki bir önceki doğrulanmış sürüm tutulur. Daha eski, adı ve SHA-256 özeti tanınan sürümler Geri Dönüşüm Kutusu’na taşınır.
 
 ### Öne çıkan özellikler
 
@@ -27,7 +38,7 @@ Yeni yayımlanan veya ticari kod imzalama sertifikasıyla imzalanmamış taşın
 
 Çalıştırmadan önce kaynağı şu şekilde doğrulayın:
 
-1. Dosyayı yalnızca [https://github.com/RevDeisDou/FotoGaleri-Releases/releases/latest](https://github.com/RevDeisDou/FotoGaleri-Releases/releases/latest) sayfasından indirdiğinizi ve dosya adının `FotoGaleri-vX.Y.Z.exe` biçiminde olduğunu kontrol edin.
+1. Dosyayı yalnızca [https://github.com/RevDeisDou/FotoGaleri-Releases/releases/latest](https://github.com/RevDeisDou/FotoGaleri-Releases/releases/latest) sayfasından indirdiğinizi ve dosya adının `Setup.exe` veya `FotoGaleri-vX.Y.Z.exe` biçiminde olduğunu kontrol edin.
 2. PowerShell'de indirilen dosyanın SHA-256 özetini hesaplayıp aynı sürümdeki `SHA256SUMS.txt` dosyasıyla karşılaştırın:
 
    ```powershell
